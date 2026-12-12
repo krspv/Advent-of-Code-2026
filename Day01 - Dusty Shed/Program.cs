@@ -18,6 +18,7 @@ List<int> lstIds = [.. File.ReadAllLines(fileName).Select(Int32.Parse)];
 
 
 
+
 stopwatch.Start();
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////
 // Part 1
@@ -28,8 +29,8 @@ static Dictionary<int, int> LambdaFn(Dictionary<int, int> dict, int id) {
 
 int nProduct = lstIds
     .Aggregate(new Dictionary<int, int>(), LambdaFn)
-    .OrderByDescending(kv => kv.Value)
-    .Take(3)
+    .OrderBy(kv => kv.Value)
+    .TakeLast(3)
     .Aggregate(1, (p, kv) => p * kv.Key);
 // Part 1
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////
