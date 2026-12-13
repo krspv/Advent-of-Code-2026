@@ -82,6 +82,7 @@ PrintHelper.ПечатиЕлкаЗаКрај();
 
 
 
+#pragma warning disable
 void DebugWatcher(int row, int col, int row1, int col1, int row2, int col2, int row3, int col3) {
   List<char[]> clone = [.. forrest.Select(str => str.ToCharArray())];
   clone[row][col] = 'O';
@@ -92,3 +93,4 @@ void DebugWatcher(int row, int col, int row1, int col1, int row2, int col2, int 
   string result = string.Join("\n", clone.Select(chars => new string(chars)));
   int breakpoint_line = 0;
 }
+#pragma warning restore

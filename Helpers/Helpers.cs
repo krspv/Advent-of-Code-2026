@@ -8,7 +8,7 @@ namespace Helpers {
   public class PrintHelper {
     public static void ПечатиНаслов(int ден, string име) {
       Console.ForegroundColor = ConsoleColor.White;
-      Console.Write($"Ден {ден.ToString("D2")}: ");
+      Console.Write($"Ден {ден:D2}: ");
       Console.ForegroundColor = ConsoleColor.Cyan;
       Console.WriteLine(име);
     }
