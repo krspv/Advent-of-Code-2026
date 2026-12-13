@@ -2,6 +2,7 @@
   <Project Path="Day01 - Dusty Shed/Day01 - Dusty Shed.csproj" Id="fda65c25-78a0-4ae1-b9b2-60bf119bff3c" />
   <Project Path="Day02 - Fulminating Farmland/Day02 - Fulminating Farmland.csproj" Id="57802485-38ac-4f87-a950-1076f051d765" />
   <Project Path="Day03 - Foggy Forest/Day03 - Foggy Forest.csproj" Id="c3cc683b-4d07-4647-84b4-123fa6dac9fc" />
+  <Project Path="Day04 - Perilous Pier/Day04 - Perilous Pier.csproj" Id="4abd4597-89ad-439f-a71c-12360daa6ec6" />
   <Project Path="Helpers/Helpers.csproj" Id="30b07b9b-3edf-49be-9f88-7b4deef95ba0" />
   <Project Path="Test/Test.csproj" Id="211581a1-91f0-45a4-9ac4-f9e37e25a7f3" />
 </Solution>
